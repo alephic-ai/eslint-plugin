@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T00:34:52.611Z",
-  "currentNodeId": "review_mode",
+  "currentNodeId": "build_review_packet",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -612,12 +612,20 @@
       },
       "retryCount": 0,
       "startedAt": "2026-12-02T00:41:30.795Z"
+    },
+    "review_mode": {
+      "completedAt": "2026-12-02T00:41:33.114Z",
+      "nodeId": "review_mode",
+      "outcome": "success",
+      "output": "Conditional branch at \"review_mode\"",
+      "retryCount": 0,
+      "startedAt": "2026-12-02T00:41:33.114Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5572",
   "status": "running",
-  "updatedAt": "2026-12-02T00:41:31.084Z",
+  "updatedAt": "2026-12-02T00:41:33.115Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/eslint-plugin",
@@ -781,6 +789,19 @@
       "handler": "tool",
       "outcome": "success",
       "totalDurationMs": 284,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "review_mode": {
+      "handler": "conditional",
+      "outcome": "success",
+      "totalDurationMs": 0,
       "usage": {
         "cacheReadTokens": 0,
         "cacheWriteTokens": 0,
