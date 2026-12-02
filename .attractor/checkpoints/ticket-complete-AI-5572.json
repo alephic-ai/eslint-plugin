@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T00:34:52.611Z",
-  "currentNodeId": "lint",
+  "currentNodeId": "test",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -556,12 +556,26 @@
         "inputTokens": 697354,
         "outputTokens": 13312
       }
+    },
+    "lint": {
+      "completedAt": "2026-12-02T00:41:23.211Z",
+      "nodeId": "lint",
+      "outcome": "success",
+      "output": "$ eslint --fix . && prettier --write --log-level=error . && tsc6",
+      "outputCapture": {
+        "capturedLength": 64,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 64,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T00:41:16.847Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5572",
   "status": "running",
-  "updatedAt": "2026-12-02T00:41:14.827Z",
+  "updatedAt": "2026-12-02T00:41:23.212Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/eslint-plugin",
@@ -679,6 +693,19 @@
         "costUsd": 0.06885784,
         "inputTokens": 697354,
         "outputTokens": 13312
+      },
+      "visits": 1
+    },
+    "lint": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 6364,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
       },
       "visits": 1
     }
