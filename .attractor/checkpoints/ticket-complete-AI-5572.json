@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T00:34:52.611Z",
-  "currentNodeId": "plan_size_gate",
+  "currentNodeId": "plan_review_gate",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -458,12 +458,26 @@
       },
       "retryCount": 0,
       "startedAt": "2026-12-02T00:38:56.645Z"
+    },
+    "plan_size_gate": {
+      "completedAt": "2026-12-02T00:38:59.524Z",
+      "nodeId": "plan_size_gate",
+      "outcome": "success",
+      "output": "",
+      "outputCapture": {
+        "capturedLength": 0,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 0,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T00:38:59.244Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5572",
   "status": "running",
-  "updatedAt": "2026-12-02T00:38:57.282Z",
+  "updatedAt": "2026-12-02T00:38:59.525Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/eslint-plugin",
@@ -523,6 +537,19 @@
       "handler": "tool",
       "outcome": "success",
       "totalDurationMs": 636,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "plan_size_gate": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 280,
       "usage": {
         "cacheReadTokens": 0,
         "cacheWriteTokens": 0,
