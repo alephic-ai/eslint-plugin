@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T00:34:52.611Z",
-  "currentNodeId": "verify_plan",
+  "currentNodeId": "plan_size_gate",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -444,12 +444,26 @@
         "inputTokens": 50,
         "outputTokens": 24100
       }
+    },
+    "verify_plan": {
+      "completedAt": "2026-12-02T00:38:57.281Z",
+      "nodeId": "verify_plan",
+      "outcome": "success",
+      "output": "Plan found\nac.json valid\nplan-meta-draft.json validated (1 task titles, 1 files)",
+      "outputCapture": {
+        "capturedLength": 80,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 80,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T00:38:56.645Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5572",
   "status": "running",
-  "updatedAt": "2026-12-02T00:38:54.548Z",
+  "updatedAt": "2026-12-02T00:38:57.282Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/eslint-plugin",
@@ -502,6 +516,19 @@
         "costUsd": 1.176894,
         "inputTokens": 50,
         "outputTokens": 24100
+      },
+      "visits": 1
+    },
+    "verify_plan": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 636,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
       },
       "visits": 1
     }
