@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-02T00:34:52.611Z",
-  "currentNodeId": "ac_verify",
+  "currentNodeId": "review_mode",
   "graphFile": "/vercel/sandbox/alephic-envoy/scripts/attractor/pipelines/ticket-complete.ir.json",
   "nodeStates": {
     "start": {
@@ -598,12 +598,26 @@
       },
       "retryCount": 0,
       "startedAt": "2026-12-02T00:41:28.747Z"
+    },
+    "ac_verify": {
+      "completedAt": "2026-12-02T00:41:31.079Z",
+      "nodeId": "ac_verify",
+      "outcome": "success",
+      "output": "All ACs have status and evidence",
+      "outputCapture": {
+        "capturedLength": 32,
+        "lengthUnit": "utf16_code_units",
+        "originalLength": 32,
+        "truncated": false
+      },
+      "retryCount": 0,
+      "startedAt": "2026-12-02T00:41:30.795Z"
     }
   },
   "parallelBranches": {},
   "pipelineId": "ticket-complete-AI-5572",
   "status": "running",
-  "updatedAt": "2026-12-02T00:41:28.765Z",
+  "updatedAt": "2026-12-02T00:41:31.084Z",
   "variables": {
     "repo.defaultBranch": "main",
     "repo.fullName": "alephic-ai/eslint-plugin",
@@ -754,6 +768,19 @@
       "handler": "tool",
       "outcome": "success",
       "totalDurationMs": 17,
+      "usage": {
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "costUsd": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      },
+      "visits": 1
+    },
+    "ac_verify": {
+      "handler": "tool",
+      "outcome": "success",
+      "totalDurationMs": 284,
       "usage": {
         "cacheReadTokens": 0,
         "cacheWriteTokens": 0,
