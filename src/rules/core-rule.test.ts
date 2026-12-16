@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { coreRule } from './core-rule.ts'
 
 describe('coreRule', () => {
-  it.each(['no-restricted-syntax', 'no-undef-init'])(
+  it.each(['no-restricted-syntax', 'no-undef-init'] as const)(
     "exports ESLint's own %s",
     (name) => {
       const core = builtinRules.get(name)
@@ -17,6 +17,7 @@ describe('coreRule', () => {
   )
 
   it('throws, naming the rule and the ESLint version, for a missing rule', () => {
+    // @ts-expect-error not a core rule name, which is the case under test
     expect(() => coreRule('no-such-rule')).toThrow(
       /ESLint \d+\.\d+\.\d+ has no core rule "no-such-rule"/,
     )
