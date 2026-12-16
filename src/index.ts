@@ -1,11 +1,15 @@
 import type { ESLint, Linter } from 'eslint'
 
 import packageJson from '../package.json' with { type: 'json' }
+import { rule as noRestrictedSyntax } from './rules/no-restricted-syntax.ts'
+import { rule as noUndefInit } from './rules/no-undef-init.ts'
 import { rule as requireAuthWrapper } from './rules/require-auth-wrapper.ts'
 import { rule as symmetricNeverExclusions } from './rules/symmetric-never-exclusions.ts'
 import { rule as testExercisesCode } from './rules/test-exercises-code.ts'
 
 const rules = {
+  'no-restricted-syntax': noRestrictedSyntax,
+  'no-undef-init': noUndefInit,
   'require-auth-wrapper': requireAuthWrapper,
   'symmetric-never-exclusions': symmetricNeverExclusions,
   'test-exercises-code': testExercisesCode,
@@ -39,6 +43,8 @@ recommended.push({
   name: '@alephic/recommended',
   plugins: { '@alephic': plugin },
   rules: {
+    '@alephic/no-restricted-syntax': 'off',
+    '@alephic/no-undef-init': 'off',
     '@alephic/require-auth-wrapper': 'off',
     '@alephic/symmetric-never-exclusions': 'error',
     '@alephic/test-exercises-code': 'error',
