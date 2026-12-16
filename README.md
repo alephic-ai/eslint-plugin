@@ -36,6 +36,27 @@ export default defineConfig([
 ])
 ```
 
+## Using the rules with oxlint
+
+oxlint can load this plugin as a JS plugin:
+
+```ts
+// oxlint.config.ts
+import { defineConfig } from 'oxlint'
+
+export default defineConfig({
+  jsPlugins: [{ name: '@alephic-ai', specifier: '@alephic/eslint-plugin' }],
+  rules: {
+    '@alephic-ai/no-undef-init': 'error',
+  },
+})
+```
+
+`no-restricted-syntax` and `no-undef-init` are ESLint's own core rules,
+exported unchanged only for oxlint, which has no built-in version of them. They
+come from your installed `eslint` package, so `eslint` must be installed. In
+ESLint, use the core rules directly.
+
 ## Rules
 
 <!-- begin auto-generated rules list -->
@@ -47,6 +68,8 @@ export default defineConfig([
 
 | Name                                                                   | Description                                                                                                                                                    | 💼 | 🚫 | 🔧 |
 | :--------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------- | :- | :- | :- |
+| [no-restricted-syntax](docs/rules/no-restricted-syntax.md)             | Disallow specified syntax                                                                                                                                      |    | ✅  |    |
+| [no-undef-init](docs/rules/no-undef-init.md)                           | Disallow initializing variables to `undefined`                                                                                                                 |    | ✅  | 🔧 |
 | [require-auth-wrapper](docs/rules/require-auth-wrapper.md)             | Require Next.js pages, layouts, route handlers and server actions to be exported as a direct call to an auth wrapper                                           |    | ✅  |    |
 | [symmetric-never-exclusions](docs/rules/symmetric-never-exclusions.md) | Enforce symmetric ?: never exclusions in discriminated union types                                                                                             | ✅  |    | 🔧 |
 | [test-exercises-code](docs/rules/test-exercises-code.md)               | Require test describe/it titles to name identifiers that the file actually references, so tests exercise the real code instead of a parallel reimplementation. | ✅  |    |    |
