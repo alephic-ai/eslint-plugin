@@ -1,5 +1,13 @@
 # @alephic-ai/eslint-plugin
 
+## 0.4.0
+
+### Minor Changes
+
+- - Add `no-restricted-syntax` and `no-undef-init` rule exports for use with
+    oxlint, re-exporting ESLint's own core rules since oxlint can't load them
+    directly ([#16](https://github.com/alephic-ai/eslint-plugin/issues/16))
+
 ## 0.3.0
 
 ### Minor Changes
