@@ -1,5 +1,13 @@
 # @alephic-ai/eslint-plugin
 
+## 0.4.1
+
+### Patch Changes
+
+- - Update @typescript-eslint/utils to ^8.78.0, removing a vulnerable transitive
+    minimatch dependency
+    ([#18](https://github.com/alephic-ai/eslint-plugin/issues/18))
+
 ## 0.4.0
 
 ### Minor Changes
